@@ -30,7 +30,7 @@
       "php": "^8.3",
       "contao/core-bundle": "^5.7 || ^6.0",
         "symfony/security-bundle": "^6.4 || ^7.0",
-        "diversworld/contao-diveclub-bundle": "^3.4"
+      "diversworld/contao-diveclub-bundle": "^3.0"
     },
     "require-dev": {
         "contao/easy-coding-standard": "^6.13",
